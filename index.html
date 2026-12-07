@@ -421,8 +421,9 @@ function approveOne(id){
       ensureCategoryExists(item.cat);
       item.isNewCat = false;
       approved.unshift(item);
-      refreshStats();
-      showPending();
+        refreshStats();
+    saveAllData();
+    showPending();
       notify("تمت الموافقة ونشر: " + item.name + " في قسم " + item.cat);
       return;
     }
